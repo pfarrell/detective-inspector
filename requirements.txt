@@ -1,0 +1,16 @@
+# Detective Inspector - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+python>=3.9
+
+# Will be populated as we build the tools
+# Coming soon:
+# - fastapi
+# - langchain
+# - transformers
+# - spacy
+# - scikit-learn
+# - anthropic
+# - pydantic
+# - uvicorn

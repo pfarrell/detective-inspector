@@ -1,0 +1,31 @@
+[
+  {
+    "id": "human_001",
+    "category": "cover_letter",
+    "text": "[INSERT YOUR COVER LETTER TEXT HERE]",
+    "source": "manually_written",
+    "length_words": 0,
+    "notes": "Human-written cover letter - note any typos, informal language, or unique style",
+    "ground_truth": "human"
+  },
+  {
+    "id": "human_002",
+    "category": "email",
+    "text": "[INSERT EMAIL TEXT HERE]",
+    "source": "manually_written",
+    "length_words": 0,
+    "notes": "Human-written email",
+    "ground_truth": "human"
+  },
+  {
+    "id": "hybrid_001",
+    "category": "cover_letter",
+    "text": "[INSERT AI-GENERATED TEXT THAT YOU EDITED]",
+    "source": "ai_with_edits",
+    "edit_percentage": 0,
+    "length_words": 0,
+    "notes": "AI-generated with light edits - describe what you changed",
+    "ground_truth": "hybrid",
+    "base_ai_sample_id": "ai_001"
+  }
+]

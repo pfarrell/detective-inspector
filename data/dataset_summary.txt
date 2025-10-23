@@ -1,0 +1,287 @@
+AI-GENERATED TEXT SAMPLES - QUICK REFERENCE
+============================================================
+
+ID: ai_001
+Category: cover_letter
+Style: professional_standard
+Length: 156 words
+Preview: Dear Hiring Manager,
+
+I am writing to express my strong interest in the Software Engineering positio...
+------------------------------------------------------------
+
+ID: ai_002
+Category: cover_letter
+Style: casual_enthusiastic
+Length: 161 words
+Preview: Hi there,
+
+I'm excited to apply for the Marketing Manager role at BrandWave! I've spent the last six...
+------------------------------------------------------------
+
+ID: ai_003
+Category: cover_letter
+Style: formal_technical
+Length: 172 words
+Preview: To the Hiring Committee,
+
+I am pleased to submit my application for the Senior Data Scientist positi...
+------------------------------------------------------------
+
+ID: ai_004
+Category: blog_post
+Style: thought_leadership
+Length: 187 words
+Preview: The Future of Remote Work: What Leaders Need to Know
+
+The landscape of work has fundamentally change...
+------------------------------------------------------------
+
+ID: ai_005
+Category: blog_post
+Style: personal_conversational
+Length: 198 words
+Preview: 5 Kitchen Gadgets That Actually Changed My Life
+
+I used to be skeptical of kitchen gadgets. How many...
+------------------------------------------------------------
+
+ID: ai_006
+Category: blog_post
+Style: technical_tutorial
+Length: 196 words
+Preview: Understanding OAuth 2.0: A Developer's Guide
+
+OAuth 2.0 is an authorization framework that enables a...
+------------------------------------------------------------
+
+ID: ai_007
+Category: product_description
+Style: marketing_copy
+Length: 178 words
+Preview: Introducing the UltraBlend Pro 3000 - Where Power Meets Precision
+
+Transform your kitchen with our m...
+------------------------------------------------------------
+
+ID: ai_008
+Category: product_description
+Style: saas_marketing
+Length: 172 words
+Preview: CloudSync Premium - Secure File Storage Simplified
+
+Your files, everywhere you need them. CloudSync ...
+------------------------------------------------------------
+
+ID: ai_009
+Category: product_description
+Style: eco_conscious_marketing
+Length: 172 words
+Preview: EcoCanvas Reusable Grocery Bags - Shop Sustainably in Style
+
+Ditch disposable bags without sacrifici...
+------------------------------------------------------------
+
+ID: ai_010
+Category: social_media
+Style: linkedin_professional
+Length: 128 words
+Preview: Just launched our new feature and I couldn't be more excited! 🚀
+
+After months of listening to user f...
+------------------------------------------------------------
+
+ID: ai_011
+Category: social_media
+Style: twitter_thread_style
+Length: 113 words
+Preview: Unpopular opinion: Your morning routine doesn't need to be complicated.
+
+You don't need to wake up a...
+------------------------------------------------------------
+
+ID: ai_012
+Category: social_media
+Style: instagram_food
+Length: 130 words
+Preview: This recipe changed everything for me 😍
+
+I've been making the same boring chicken dinners for YEARS....
+------------------------------------------------------------
+
+ID: ai_013
+Category: technical_documentation
+Style: api_documentation
+Length: 189 words
+Preview: API Reference: User Authentication
+
+Overview
+The Authentication API provides secure methods for user...
+------------------------------------------------------------
+
+ID: ai_014
+Category: technical_documentation
+Style: tutorial_documentation
+Length: 224 words
+Preview: Getting Started with React Hooks
+
+Introduction
+React Hooks allow you to use state and other React fe...
+------------------------------------------------------------
+
+ID: ai_015
+Category: technical_documentation
+Style: operational_documentation
+Length: 218 words
+Preview: Database Migration Guide
+
+This document outlines the process for migrating from PostgreSQL 12 to Pos...
+------------------------------------------------------------
+
+ID: ai_016
+Category: email
+Style: professional_email
+Length: 147 words
+Preview: Subject: Q4 Planning Meeting - Action Items
+
+Hi team,
+
+Thank you for a productive planning session t...
+------------------------------------------------------------
+
+ID: ai_017
+Category: email
+Style: networking_email
+Length: 153 words
+Preview: Subject: Following up on our conversation
+
+Hi Rebecca,
+
+It was great meeting you at the conference l...
+------------------------------------------------------------
+
+ID: ai_018
+Category: email
+Style: casual_work_email
+Length: 103 words
+Preview: Subject: Quick question about the deployment
+
+Hey Jordan,
+
+Hope you're doing well! I have a quick qu...
+------------------------------------------------------------
+
+ID: ai_019
+Category: article_excerpt
+Style: journalism_balanced
+Length: 220 words
+Preview: The Rise of Vertical Farming: Feeding Cities of the Future
+
+As urban populations continue to grow an...
+------------------------------------------------------------
+
+ID: ai_020
+Category: article_excerpt
+Style: pop_culture_analysis
+Length: 210 words
+Preview: Why Everyone Is Suddenly Talking About Dopamine Fasting
+
+Scroll through wellness influencer accounts...
+------------------------------------------------------------
+
+ID: ai_021
+Category: academic_style
+Style: academic_abstract
+Length: 201 words
+Preview: Abstract
+
+This study examines the relationship between remote work adoption and employee productivit...
+------------------------------------------------------------
+
+ID: ai_022
+Category: academic_style
+Style: academic_introduction
+Length: 189 words
+Preview: Introduction
+
+The phenomenon of algorithmic bias in machine learning systems has garnered increasing...
+------------------------------------------------------------
+
+ID: ai_023
+Category: creative_writing
+Style: short_fiction
+Length: 211 words
+Preview: The Last Bookstore
+
+The bell above the door chimed as Sarah stepped inside, and the scent of old pap...
+------------------------------------------------------------
+
+ID: ai_024
+Category: creative_writing
+Style: poetry
+Length: 112 words
+Preview: Morning Ritual
+
+Steam rises from the coffee cup,
+curling like questions I haven't asked yet.
+The kit...
+------------------------------------------------------------
+
+ID: ai_025
+Category: review
+Style: restaurant_review
+Length: 212 words
+Preview: Restaurant Review: Harvest Moon Bistro
+
+Tucked away on a quiet side street, Harvest Moon Bistro offe...
+------------------------------------------------------------
+
+ID: ai_026
+Category: review
+Style: book_review
+Length: 223 words
+Preview: Book Review: "The Midnight Library" by Matt Haig
+
+Matt Haig's "The Midnight Library" explores the ag...
+------------------------------------------------------------
+
+ID: ai_027
+Category: business_memo
+Style: business_memo
+Length: 213 words
+Preview: MEMORANDUM
+
+TO: All Department Heads
+FROM: Jennifer Martinez, VP of Operations
+DATE: October 15, 202...
+------------------------------------------------------------
+
+ID: ai_028
+Category: forum_post
+Style: forum_discussion
+Length: 153 words
+Preview: Subject: Best practices for managing technical debt?
+
+Hey everyone,
+
+I'm currently leading a team at...
+------------------------------------------------------------
+
+ID: ai_029
+Category: forum_post
+Style: reddit_update
+Length: 174 words
+Preview: Subject: [UPDATE] Finally automated my morning routine!
+
+Original post was 6 months ago asking about...
+------------------------------------------------------------
+
+ID: ai_030
+Category: how_to_guide
+Style: how_to_guide
+Length: 254 words
+Preview: How to Start a Vegetable Garden for Beginners
+
+Starting a vegetable garden can seem overwhelming, bu...
+------------------------------------------------------------
+
